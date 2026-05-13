@@ -1,0 +1,332 @@
+<resources>
+    <string name="app_name">Wishes</string>
+    <string name="register">Register</string>
+    <string name="register_title">Register</string>
+    <string name="register_subtitle">Enter your personal information</string>
+    <string name="username">Username</string>
+    <string name="enter_your_name">Enter your name</string>
+    <string name="email">Email</string>
+    <string name="enter_your_email">Enter your email</string>
+    <string name="password">Password</string>
+    <string name="enter_password">Enter password</string>
+    <string name="back_button">Back</string> <!-- Kept, renamed from back -->
+    <string name="login">Login</string>
+    <string name="login_to_countinue">Login to continue using the app</string>
+    <string name="already_have_account">Already have account?</string>
+    <string name="dont_have_an_account">Don\'t have an account</string>
+    <string name="home_greeting_vam">you</string>
+    <string name="home_greeting_prekrasnogo">a wonderful</string>
+    <string name="home_greeting">Wishing</string>
+    <string name="exit">Exit</string>
+    <string name="send_wish">Send wish</string>
+    <string name="get_wishes">Open wish</string>
+    <string name="loading_current_date">Loading dates in a month</string>
+    <string name="copied">Key copied</string>
+    <string name="continue_string">Continue</string>
+    <string name="name_invalid">Name  must be 2 to 24 characters long</string>
+    <string name="email_invalid">Invalid email format</string>
+    <string name="password_invalid">Password must be 8 to 24 characters long</string>
+    <string name="another_date">Another Date</string>
+    <string name="loading_holidays">Loading Holidays</string>
+    <string name="retry_button">Retry</string> <!-- Kept -->
+    <string name="holidays">Holidays</string>
+    <string name="another_holiday">Another occasion</string>
+    <string name="profile_update_error">Failed to update profile. Please try again.</string>
+    <string name="profile_updated_successfully">Profile updated successfully!</string>
+    <string name="enter_current_password">Enter current password</string>
+    <string name="current_password">Current password</string>
+    <string name="new_password">New password</string>
+    <string name="enter_new_password">Enter new password</string>
+    <string name="loading">Loading…</string>
+    <string name="wish_key_not_setup">Wish key not setup</string>
+    <string name="refresh">Refresh</string>
+
+    <string name="back_to_home">Back to Home</string>
+    <string name="unknown_error">An unknown error occurred.</string>
+    <string name="error_unauthorized">Session expired. Please sign in again.</string>
+    <string name="error_too_many_requests">Too many requests. Please try again later.</string>
+    <string name="error_service_unavailable">Service is temporarily unavailable. Please try again later.</string>
+    <string name="error_unknown">An unknown error occurred. Please try again.</string>
+    <string name="error_invalid_credentials">Invalid email or password.</string>
+    <string name="info_icon_description">Information</string>
+
+    <!-- Edit wish dialog -->
+    <string name="edit_wish_title">Edit wish</string>
+    <string name="edit_wish_text_label">Wish text</string>
+    <string name="edit_wish_max_views_label">Max viewers (0 = unlimited)</string>
+    <string name="edit_wish_blur_label">Blur image</string>
+    <string name="edit_wish_open_date_label">Open date</string>
+    <string name="edit_wish_save">Save</string>
+    <string name="edit_wish_save_success">Wish updated</string>
+    <string name="edit_wish_action">Edit</string>
+    <string name="refresh_list">Refresh</string>
+
+    <!-- Friends -->
+    <string name="friends">Friends</string>
+    <string name="friends_tab_mine">My friends</string>
+    <string name="friends_tab_incoming">Incoming</string>
+    <string name="friends_tab_outgoing">Outgoing</string>
+    <string name="friends_search_users">Find friends</string>
+    <string name="friends_search_placeholder">Enter at least 2 characters…</string>
+    <string name="friends_send_request">Add</string>
+    <string name="friends_accept">Accept</string>
+    <string name="friends_decline">Decline</string>
+    <string name="friends_remove">Remove</string>
+    <string name="friends_cancel_request">Cancel</string>
+    <string name="friends_already">In friends</string>
+    <string name="friends_no_friends">No friends yet — invite someone via search.</string>
+    <string name="friends_no_incoming">No incoming requests.</string>
+    <string name="friends_no_outgoing">No outgoing requests.</string>
+    <string name="friends_empty_search">Type at least 2 characters to search.</string>
+    <string name="friends_empty_search_results">No users found.</string>
+    <string name="friends_close_search">Close search</string>
+
+    <!-- Comments -->
+    <string name="comments_title">Comments</string>
+    <string name="comments_input_placeholder">Write a comment…</string>
+    <string name="comments_send">Send</string>
+    <string name="comments_empty">No comments yet. Be the first!</string>
+    <string name="comments_edit">Edit</string>
+    <string name="comments_delete">Delete</string>
+    <string name="comments_save">Save</string>
+    <string name="comments_show">Comments</string>
+
+    <!-- Send Wish Screen States -->
+    <string name="sending_wish_loading">Sending wish…</string>
+    <string name="wish_sent_success_title">Wish Sent Successfully!</string>
+    <string name="wish_sent_success_message">Your wish has been sent! The unique key is: %1$s</string> <!-- %1$s is for the key -->
+
+    <!-- Send Wish Input Content -->
+    <string name="image_section_title">Image</string>
+    <string name="send_button">Send</string>
+
+    <!-- Tabs -->
+    <string name="tab_gallery">From Gallery</string>
+    <string name="tab_generate">Generate</string>
+
+    <!-- Wish Text Input -->
+    <string name="generating_text_loading">Generating wish text…</string>
+    <string name="wish_text_placeholder">Enter your wish text</string>
+    <string name="clear_text_button">Clear text</string> <!-- Kept -->
+    <string name="regenerate_text_button">Improve text</string>
+    <string name="error_generating_text">Error generating text.</string>
+
+    <!-- Image From Gallery -->
+    <string name="selected_image_description">Selected image</string>
+    <string name="select_other_image_button">Select Other Image</string>
+    <string name="uploading_image_loading">Uploading image to server…</string>
+    <string name="error_uploading_image">Error uploading image.</string>
+    <string name="select_image_button">Select Image</string>
+    <string name="error_preparing_upload">Error preparing upload.</string>
+    <string name="preparing_upload_loading">Preparing for upload…</string>
+    <string name="error_loading_image">Error loading image.</string> <!-- Also used in GeneratedImage -->
+
+    <!-- Generated Image -->
+    <string name="loading_models">Loading styles…</string>
+    <string name="error_loading_models">Error loading styles.</string>
+    <string name="no_models_available">No generation styles available.</string>
+    <string name="generate_image_button">Generate Image</string>
+    <string name="generating_image_loading">Generating image…</string>
+    <string name="error_generating_image">Error generating image.</string>
+    <string name="generated_image_description">Generated image</string>
+    <string name="loading_generated_image">Successfully generated! Loading…</string>
+    <string name="generate_again_button">Generate Again</string>
+
+    <!-- Additional Settings -->
+    <string name="additional_settings_title">Additional Settings</string>
+    <string name="collapse_settings">Collapse settings</string>
+    <string name="expand_settings">Expand settings</string>
+    <string name="blur_image_setting">Blur image</string>
+    <string name="max_views_label">Maximum number of views</string>
+    <string name="max_views_placeholder">0 - unlimited</string>
+    <string name="max_views_tooltip">The number of people who can open the wish.</string>
+    <string name="open_date_label">Opening Date</string>
+    <string name="calendar_icon_description">Select date</string>
+    <string name="open_date_tooltip">The date when the recipient can open the wish.</string>
+
+    <!-- Profile Screen Specific Strings -->
+    <string name="edit_profile">Edit Profile</string>
+    <string name="logout_all_devices">Sign out everywhere</string>
+    <string name="logout_all_dialog_title">Sign out from all devices?</string>
+    <string name="logout_all_dialog_message">All your sessions on every device will be terminated. You will need to sign in again.</string>
+    <string name="profile_coins">Coins</string>
+    <string name="profile_login_streak">Login streak</string>
+    <string name="profile_wishes_created">Wishes sent</string>
+    <string name="cancel">Cancel</string>
+    <string name="confirm">Confirm</string>
+    <string name="close_profile_editing">Close Profile Editing</string>
+    <string name="profile_editing">Profile Editing</string>
+    <string name="edit_avatar">Edit Avatar</string>
+
+    <string name="enter_new_password_optional">Enter new password (optional)</string>
+    <string name="password_invalid_length">Password must be between 8 and 24 characters</string>
+
+    <string name="enter_current_password_to_save">Enter current password to save changes</string>
+    <string name="current_password_required">Current password is required</string>
+
+    <string name="toggle_password_visibility">Toggle password visibility</string>
+    <string name="profile_avatar">Profile Avatar</string>
+
+    <string name="save_changes">Save Changes</string>
+
+    <string name="avatar_uploaded_successfully">Avatar uploaded successfully</string>
+    <string name="avatar_upload_error">Error uploading avatar: %s</string>
+
+    <string name="verify_email_message">A code has been sent to your email %1$s</string>
+    <string name="verify_email_enter_code">Enter it below</string>
+    <string name="resend_verification_code">Resend Verification Code</string>
+    <string name="resend_verification_code_timer">Resend Verification Code in %1$ds</string>
+    <string name="verifying_code_loading">Verifying code..</string>
+
+    <string name="loading_dates">Loading dates</string>
+    <string name="key_not_found">Key not found</string>
+    <string name="no_wishes">No wishes</string>
+    <string name="empty_wish_list">Empty wish list</string>
+    <string name="wish_open_date_message">Can be opened from %1$s</string>
+    <string name="future_wish">Future Wish</string>
+    <string name="enter_key_placeholder">Enter key</string>
+    <string name="search_icon">Search Icon</string>
+
+    <string name="loading_wish">Loading wish</string>
+
+    <string name="close_drawer">Close drawer</string>
+    <string name="profile">Profile</string>
+    <string name="sent_wishes">Sent wishes</string>
+    <string name="viewed_keys">Viewed keys</string>
+    <string name="widgets">Widgets</string>
+    <string name="default_avatar">Default avatar</string>
+    <string name="user_avatar">User avatar</string>
+    <string name="viewed_keys_icon">Viewed keys icon</string>
+    <string name="widgets_icon">Widgets icon</string>
+
+    <string name="view_history_loading_message">Loading view history</string>
+    <string name="view_history_empty_message">No views yet</string>
+    <string name="view_history_empty_image_description">Empty Watches</string>
+    <string name="user_icon_description">User Icon</string>
+
+    <string name="widget_screen_title">Enter widget key</string>
+
+    <string name="regenerate_key_confirmation_dialog_title">Confirm Key Regeneration</string>
+    <string name="regenerate_key_confirmation_dialog_message">Are you sure you want to regenerate the key? Your wishes will not be deleted. The current key will become unavailable. Wishes will only be accessible with the new key.</string>
+    <string name="regenerate_key_confirmation_dialog_confirm_button">Yes</string>
+    <string name="regenerate_key_confirmation_dialog_dismiss_button">Cancel</string>
+
+    <string name="loading_sent_wishes">Loading sent wishes..</string>
+    <string name="no_sent_wishes">No sent wishes</string>
+    <string name="empty_sending_wishes">Empty Sending Wishes</string>
+    <string name="sent_wishes_history">Sent Wishes History</string>
+    <string name="wish_number">Wish #%1$d</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="wish_image">Wish Image</string>
+    <string name="loading_image">Loading image</string>
+    <string name="open_in_full">Open in full</string>
+    <string name="no_view_limit">View limit is not set</string>
+    <string name="view_limit">View limit: %1$d</string>
+    <string name="wish_blurred">Wish is blurred</string>
+    <string name="wish_not_blurred">Wish is not blurred</string>
+    <string name="wish_date_is">Wish date %1$s</string>
+    <string name="open_date_is">Open date %1$s</string>
+    <string name="view_history">View History</string>
+    <string name="full_screen_wish_image">Full Screen Wish Image</string>
+    <string name="close">Close</string>
+
+    <string name="key_logs_history_error_message">Error loading key view history</string>
+    <string name="key_logs_history_loading_message">Loading key view history</string>
+    <string name="key_logs_history_empty_list">Key view history is empty</string>
+    <string name="key_logs_history_empty_image_description">Empty Watches</string>
+    <string name="key_logs_history_title">Key View History</string>
+    <string name="key_logs_history_show_duplicates">Show duplicates</string>
+    <string name="key_logs_history_viewed_at">Viewed: %1$s (UTC+0)</string>
+    <string name="key_logs_history_search_icon_description">Search key icon</string>
+
+    <string name="success_wish_created_title">Wish created successfully!</string>
+    <string name="success_wish_created_instruction">Copy the key and share it so others can see your wish.</string>
+    <string name="key_copied_message">Key copied</string>
+    <string name="copy_key_description">Copy</string>
+    <string name="share_key_intent_title">Share key</string>
+    <string name="share_key_description">Share</string>
+    <string name="navigate_to_home_screen_button">To Home Screen</string>
+
+    <string name="not_enough_coins">Not enough coins</string>
+
+    <string name="buns_info">In honor of successful registration, we give you 100 coins and 5 free wishes</string>
+    <string name="thanks">Thank you!</string>
+
+    <string name="widget_settings_title">Widget Settings</string>
+    <string name="widget_screen_instruction">Enter the key for the widget. This key will be used to retrieve and display data. The widget displays the last available sent wish</string>
+    <string name="widget_screen_key_label">Widget Key</string>
+    <string name="widget_screen_save_key_button">Save Key and Update Widgets</string>
+    <string name="widget_screen_add_widget_button">Add Widget to Home</string>
+    <string name="widget_screen_update_widget_button">Force Background Update</string>
+    <string name="widget_screen_saved_key_title">Currently Saved Key:</string>
+    <string name="widget_screen_pin_widget_error">Widget pinning not supported</string>
+
+    <string name="show_past_wishes">Show the past</string>
+
+    <string name="shop">Shop</string>
+
+    <string name="bonus">Bonuses</string>
+
+    <string name="daily_bonus_streak">Daily Bonus Streak</string>
+    <string name="next_bonus">Next Bonus: %1$s %2$s</string>
+    <string name="bonus_ready_to_claim">Bonus is ready to claim!</string>
+    <string name="claim_in_hours_minutes">Claim in: %1$dh %2$dm</string>
+    <string name="claim_in_minutes">Claim in: %1$dm</string>
+    <string name="claim_reward">Claim Reward</string>
+    <string name="coins">coins</string>
+    <string name="bonus_claimed_success">Bonus claimed successfully! You received %1$s %2$s.</string>
+    <string name="bonus_received_coins">You received %1$s %2$s!</string>
+    <string name="bonus_claim_failed">Failed to claim bonus</string>
+
+
+    <string name="ad_not_available_yet">Ad is not available yet. Please wait a moment.</string>
+    <string name="ad_reward_received">You received a reward: %1$d %2$s!</string>
+    <string name="ad_not_loaded">Ad is not loaded. Please try again later.</string>
+    <string name="watch_ad_and_get_reward">Watch Ad</string>
+    <string name="ad_available_in_minute">Ad available in less than a minute</string>
+    <string name="ad_loading_wait">Ad is loading, please wait…</string>
+    <string name="ad_loading">Loading ad…</string>
+
+    <string name="ad_available_in">Ad available in %1$d seconds</string>
+    <string name="share_wish_title">Share wish title</string>
+
+    <string name="share_the_wish">Share the wish you created</string>
+
+    <string name="app_info_text">\n\nYou can find more of my wishes by key %1$s in the app https://play.google.com/store/apps/details?id=com.vangelnum.wishes You can also create your own wish there.</string>
+    <string name="share_image_download_failed">Failed to download image for sharing</string>
+    <string name="share_image_preparation_error">Error preparing image: %1$s</string>
+    <string name="share_no_app_found">No application found to handle content sharing</string>
+
+    <string name="downloading_image">Downloading image</string>
+    <string name="downloading_image_description">Downloading image</string>
+    <string name="download_started">Download started…</string>
+    <string name="download_failed">Download failed</string>
+
+    <string name="failed_holidays">Error loading holidays</string>
+    <string name="loading_profile">Loading your profile…</string>
+    <string name="update_profile_waiting">Updating profile..</string>
+
+    <string name="configure_widget">Configure widget</string>
+    <string name="save_and_add_widget">Save and add widget</string>
+
+    <string name="widget_screen_info_text">Here you can add keys to track. A separate widget can be added to the home screen for each key.</string>
+    <string name="widget_screen_create_new_key_title">Create a new key</string>
+    <string name="widget_screen_add_button_description">Add</string>
+    <string name="widget_screen_no_keys_added">You haven\'t added any keys yet.</string>
+    <string name="widget_screen_your_keys_title">Your widget keys</string>
+    <string name="widget_screen_delete_key_description">Delete key %1$s</string>
+    <string name="widget_screen_activity_not_found_error">Failed to get access to Activity.</string>
+    <string name="widget_screen_add_widget_button_text">Add widget with this key</string>
+    <string name="widget_screen_request_pin_widget_exception">Error requesting to add widget: %1$s</string>
+    <string name="widget_screen_pin_widget_not_supported_error">Your launcher does not support pinning widgets this way.</string>
+
+    <string name="successful_registration">You\'re in!</string>
+    <string name="lets_add_a_photo">Let\'s pin a photo to your card</string>
+    <string name="select_from_gallery">Pick from gallery</string>
+    <string name="select_another_photo_from_gallery">Pick another photo</string>
+    <string name="delete_photo">Remove photo</string>
+    <string name="or_text">or</string>
+    <string name="profile_update_success_subtitle">All set — see you on the home page</string>
+
+</resources>

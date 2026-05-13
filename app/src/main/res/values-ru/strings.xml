@@ -1,0 +1,330 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Wishes</string>
+    <string name="register">Зарегистрироваться</string>
+    <string name="register_title">Регистрация</string>
+    <string name="register_subtitle">Введите свои данные</string>
+    <string name="username">Имя пользователя</string>
+    <string name="enter_your_name">Введите ваше имя</string>
+    <string name="email">Email</string>
+    <string name="enter_your_email">Введите ваш email</string>
+    <string name="password">Пароль</string>
+    <string name="enter_password">Введите пароль</string>
+    <string name="back_button">Вернуться</string>
+    <string name="login">Авторизация</string>
+    <string name="login_to_countinue">Войдите чтобы пользоваться приложением</string>
+    <string name="already_have_account">Уже есть аккаунт? Войти</string>
+    <string name="dont_have_an_account">Ещё нет аккаунта? Регистрация</string>
+    <string name="home_greeting_vam">вам</string>
+    <string name="home_greeting_prekrasnogo">прекрасного</string>
+    <string name="home_greeting">Желаем</string>
+    <string name="exit">Выйти</string>
+    <string name="send_wish">Отправить пожелание</string>
+    <string name="get_wishes">Получить пожелания</string>
+    <string name="loading_current_date">Загружаем даты в месяце</string>
+    <string name="copied">Ключ скопирован</string>
+    <string name="continue_string">Продолжить</string>
+    <string name="name_invalid">Имя должно содержать от 2 до 24 символов</string>
+    <string name="email_invalid">Неверный формат электронной почты</string>
+    <string name="password_invalid">Пароль должен содержать от 8 до 24 символов</string>
+    <string name="another_date">Другая дата</string>
+    <string name="loading_holidays">Загружаем праздники</string>
+    <string name="retry_button">Попробовать еще раз</string>
+    <string name="holidays">Праздники</string>
+    <string name="another_holiday">Другой повод</string>
+    <string name="profile_update_error">Не удалось обновить профиль. Пожалуйста, попробуйте еще раз.</string>
+    <string name="profile_updated_successfully">Профиль успешно обновлен!</string>
+    <string name="enter_current_password">Введите текущий пароль</string>
+    <string name="current_password">Текущий пароль</string>
+    <string name="new_password">Новый пароль</string>
+    <string name="enter_new_password">Введите новый пароль</string>
+    <string name="loading">Загрузка…</string>
+    <string name="wish_key_not_setup">Ключ не установлен</string>
+    <string name="refresh">Обновить</string>
+
+    <string name="back_to_home">Вернуться на главный экран</string>
+    <string name="unknown_error">Произошла неизвестная ошибка.</string>
+    <string name="error_unauthorized">Сессия истекла. Пожалуйста, войдите снова.</string>
+    <string name="error_too_many_requests">Слишком много запросов. Повторите попытку позже.</string>
+    <string name="error_service_unavailable">Сервис временно недоступен. Попробуйте позже.</string>
+    <string name="error_unknown">Произошла неизвестная ошибка. Повторите попытку.</string>
+    <string name="error_invalid_credentials">Неверный email или пароль.</string>
+    <string name="info_icon_description">Информация</string>
+
+    <!-- Edit wish dialog -->
+    <string name="edit_wish_title">Редактировать поздравление</string>
+    <string name="edit_wish_text_label">Текст поздравления</string>
+    <string name="edit_wish_max_views_label">Лимит просмотров (0 = без лимита)</string>
+    <string name="edit_wish_blur_label">Размыть изображение</string>
+    <string name="edit_wish_open_date_label">Дата открытия</string>
+    <string name="edit_wish_save">Сохранить</string>
+    <string name="edit_wish_save_success">Поздравление обновлено</string>
+    <string name="edit_wish_action">Редактировать</string>
+    <string name="refresh_list">Обновить</string>
+
+    <!-- Friends -->
+    <string name="friends">Друзья</string>
+    <string name="friends_tab_mine">Мои друзья</string>
+    <string name="friends_tab_incoming">Входящие</string>
+    <string name="friends_tab_outgoing">Исходящие</string>
+    <string name="friends_search_users">Найти друзей</string>
+    <string name="friends_search_placeholder">Введите минимум 2 символа…</string>
+    <string name="friends_send_request">Добавить</string>
+    <string name="friends_accept">Принять</string>
+    <string name="friends_decline">Отклонить</string>
+    <string name="friends_remove">Удалить</string>
+    <string name="friends_cancel_request">Отменить</string>
+    <string name="friends_already">В друзьях</string>
+    <string name="friends_no_friends">Пока нет друзей — пригласите кого-нибудь через поиск.</string>
+    <string name="friends_no_incoming">Входящих заявок нет.</string>
+    <string name="friends_no_outgoing">Исходящих заявок нет.</string>
+    <string name="friends_empty_search">Введите минимум 2 символа.</string>
+    <string name="friends_empty_search_results">Пользователи не найдены.</string>
+    <string name="friends_close_search">Закрыть поиск</string>
+
+    <!-- Comments -->
+    <string name="comments_title">Комментарии</string>
+    <string name="comments_input_placeholder">Написать комментарий…</string>
+    <string name="comments_send">Отправить</string>
+    <string name="comments_empty">Комментариев ещё нет. Будьте первым!</string>
+    <string name="comments_edit">Редактировать</string>
+    <string name="comments_delete">Удалить</string>
+    <string name="comments_save">Сохранить</string>
+    <string name="comments_show">Комментарии</string>
+
+    <!-- Send Wish Screen States -->
+    <string name="sending_wish_loading">Отправляем поздравление…</string>
+    <string name="wish_sent_success_title">Поздравление успешно отправлено!</string>
+    <string name="wish_sent_success_message">Ваше поздравление отправлено! Уникальный ключ: %1$s</string> <!-- %1$s для ключа -->
+
+    <!-- Send Wish Input Content -->
+    <string name="image_section_title">Открытка</string>
+    <string name="send_button">Отправить</string>
+
+    <!-- Tabs -->
+    <string name="tab_gallery">Из галереи</string>
+    <string name="tab_generate">Сгенерировать</string>
+
+    <!-- Wish Text Input -->
+    <string name="generating_text_loading">Генерируем текст поздравления…</string>
+    <string name="wish_text_placeholder">Введите текст поздравления</string>
+    <string name="regenerate_text_button">Улучшить поздравление</string>
+    <string name="error_generating_text">Ошибка генерации текста.</string>
+
+    <!-- Image From Gallery -->
+    <string name="selected_image_description">Выбранное изображение</string>
+    <string name="select_other_image_button">Выбрать другое изображение</string>
+    <string name="uploading_image_loading">Загружаем изображение на сервер…</string>
+    <string name="error_uploading_image">Ошибка загрузки изображения.</string>
+    <string name="select_image_button">Выбрать изображение</string>
+    <string name="error_preparing_upload">Ошибка подготовки к загрузке.</string>
+    <string name="preparing_upload_loading">Подготовка к загрузке…</string>
+    <string name="error_loading_image">Ошибка загрузки изображения.</string>
+
+    <!-- Generated Image -->
+    <string name="loading_models">Загрузка стилей…</string>
+    <string name="error_loading_models">Ошибка загрузки стилей.</string>
+    <string name="no_models_available">Стили для генерации недоступны.</string>
+    <string name="generate_image_button">Сгенерировать изображение</string>
+    <string name="generating_image_loading">Генерируем изображение…</string>
+    <string name="error_generating_image">Ошибка генерации изображения.</string>
+    <string name="generated_image_description">Сгенерированное изображение</string>
+    <string name="loading_generated_image">Успешно сгенерировано! Загружаем…</string>
+    <string name="generate_again_button">Сгенерировать еще раз</string>
+
+    <!-- Additional Settings -->
+    <string name="additional_settings_title">Дополнительные настройки</string>
+    <string name="collapse_settings">Свернуть настройки</string>
+    <string name="expand_settings">Развернуть настройки</string>
+    <string name="blur_image_setting">Заблюрить изображение</string>
+    <string name="max_views_label">Максимальное количество просмотров</string>
+    <string name="max_views_placeholder">0 - без ограничений</string>
+    <string name="max_views_tooltip">Количество людей, которые смогут открыть поздравление.</string>
+    <string name="open_date_label">Дата открытия</string>
+    <string name="calendar_icon_description">Выбрать дату</string>
+    <string name="open_date_tooltip">Дата, когда получатель сможет открыть поздравление.</string>
+
+    <string name="edit_profile">Редактировать профиль</string>
+    <string name="logout_all_devices">Выйти со всех устройств</string>
+    <string name="logout_all_dialog_title">Выйти со всех устройств?</string>
+    <string name="logout_all_dialog_message">Все ваши сессии на всех устройствах будут завершены. Вам понадобится войти заново.</string>
+    <string name="profile_coins">Монеты</string>
+    <string name="profile_login_streak">Серия входов</string>
+    <string name="profile_wishes_created">Поздравлений отправлено</string>
+    <string name="cancel">Отмена</string>
+    <string name="confirm">Подтвердить</string>
+    <string name="close_profile_editing">Закрыть редактирование профиля</string>
+    <string name="profile_editing">Редактирование профиля</string>
+    <string name="edit_avatar">Редактировать аватар</string>
+
+    <string name="enter_new_password_optional">Введите новый пароль (необязательно)</string>
+    <string name="password_invalid_length">Пароль должен содержать от 8 до 24 символов</string>
+
+    <string name="enter_current_password_to_save">Введите текущий пароль (обязательно)</string>
+    <string name="current_password_required">Текущий пароль обязателен</string>
+
+    <string name="toggle_password_visibility">Переключить видимость пароля</string>
+    <string name="profile_avatar">Аватар профиля</string>
+
+    <string name="save_changes">Сохранить изменения</string>
+
+    <string name="avatar_uploaded_successfully">Аватар успешно загружен</string>
+    <string name="avatar_upload_error">Ошибка загрузки аватара: %s</string>
+
+    <string name="verify_email_message">На вашу почту %1$s был отправлен код</string>
+    <string name="verify_email_enter_code">Введите его ниже</string>
+    <string name="resend_verification_code">Отправить код повторно</string>
+    <string name="resend_verification_code_timer">Отправить код повторно через %1$dс</string>
+    <string name="verifying_code_loading">Проверяем код..</string>
+
+    <string name="loading_dates">Загружаем даты</string>
+    <string name="key_not_found">Ключ не найден</string>
+    <string name="no_wishes">Нет пожеланий</string>
+    <string name="empty_wish_list">Список пожеланий пуст</string>
+    <string name="wish_open_date_message">Можно будет открыть с %1$s</string>
+    <string name="future_wish">Будущее пожелание</string>
+    <string name="enter_key_placeholder">Введите ключ</string>
+    <string name="search_icon">Иконка поиска</string>
+    <string name="clear_text_button">Очистить текст</string>
+
+    <string name="loading_wish">Загружаем пожелания</string>
+
+    <string name="close_drawer">Закрыть меню</string>
+    <string name="profile">Профиль</string>
+    <string name="sent_wishes">Отправленные пожелания</string>
+    <string name="viewed_keys">Просмотренные ключи</string>
+    <string name="widgets">Виджеты</string>
+    <string name="default_avatar">Стандартный аватар</string>
+    <string name="user_avatar">Аватар пользователя</string>
+    <string name="viewed_keys_icon">Иконка просмотренных ключей</string>
+    <string name="widgets_icon">Иконка виджетов</string>
+
+    <string name="view_history_loading_message">Загружаем историю просмотров</string>
+    <string name="view_history_empty_message">Нет просмотров</string>
+    <string name="view_history_empty_image_description">Пустые просмотры</string>
+    <string name="user_icon_description">Иконка пользователя</string>
+
+    <string name="widget_screen_title">Введите ключ для виджета</string>
+
+    <string name="regenerate_key_confirmation_dialog_title">Подтверждение смены ключа</string>
+    <string name="regenerate_key_confirmation_dialog_message">Вы уверены, что хотите изменить ключ? Ваши пожелания не удалятся. Текущий ключ станет недоступен. Пожелания станут доступны только по новому ключу.</string>
+    <string name="regenerate_key_confirmation_dialog_confirm_button">Да</string>
+    <string name="regenerate_key_confirmation_dialog_dismiss_button">Отмена</string>
+
+    <string name="loading_sent_wishes">Загружаем отправленные пожелания..</string>
+    <string name="no_sent_wishes">Нет отправленных пожеланий</string>
+    <string name="empty_sending_wishes">Пустые отправленные пожелания</string>
+    <string name="sent_wishes_history">История отправленных пожеланий</string>
+    <string name="wish_number">Поздравление №%1$d</string>
+    <string name="delete">Удалить</string>
+    <string name="edit">Редактировать</string>
+    <string name="wish_image">Изображение к пожеланию</string>
+    <string name="loading_image">Загрузка изображения</string>
+    <string name="open_in_full">Открыть на весь экран</string>
+    <string name="no_view_limit">Ограничение на просмотр не установлено</string>
+    <string name="view_limit">Ограничение на просмотры: %1$d</string>
+    <string name="wish_blurred">Пожелание заблюрено</string>
+    <string name="wish_not_blurred">Пожелание не заблюрено</string>
+    <string name="wish_date_is">Дата пожелания %1$s</string>
+    <string name="open_date_is">Дата открытия %1$s</string>
+    <string name="view_history">История просмотров</string>
+    <string name="full_screen_wish_image">Изображение пожелания на весь экран</string>
+    <string name="close">Закрыть</string>
+
+    <string name="key_logs_history_error_message">Ошибка загрузки истории просмотров ключей</string>
+    <string name="key_logs_history_loading_message">Загружаем историю просмотров ключей</string>
+    <string name="key_logs_history_empty_list">Список просмотренных ключей пуст</string>
+    <string name="key_logs_history_empty_image_description">Пусто</string>
+    <string name="key_logs_history_title">История просмотров ключей</string>
+    <string name="key_logs_history_show_duplicates">Показывать дубликаты</string>
+    <string name="key_logs_history_viewed_at">Просмотрено: %1$s (UTC+0)</string>
+    <string name="key_logs_history_search_icon_description">Иконка поиска ключа</string>
+
+    <string name="success_wish_created_title">Пожелание успешно создано!</string>
+    <string name="success_wish_created_instruction">Скопируйте ключ и поделитесь им, чтобы другие смогли увидеть ваше пожелание.</string>
+    <string name="key_copied_message">Ключ скопирован</string>
+    <string name="copy_key_description">Скопировать</string>
+    <string name="share_key_intent_title">Поделиться ключом</string>
+    <string name="share_key_description">Поделиться</string>
+    <string name="navigate_to_home_screen_button">На главную</string>
+
+    <string name="not_enough_coins">Недостаточно монет</string>
+
+    <string name="buns_info">В честь успешной регистрации мы дарим вам 100 монет и 5 бесплатных пожеланий</string>
+    <string name="thanks">Спасибо!</string>
+
+    <string name="widget_settings_title">Настройки виджета</string>
+    <string name="widget_screen_instruction">Введите ключ для виджета. Этот ключ будет использоваться для получения и отображения данных. В виджете отображается последнее доступное отправленное пожелание</string>
+    <string name="widget_screen_key_label">Ключ виджета</string>
+    <string name="widget_screen_save_key_button">Сохранить ключ и обновить виджеты</string>
+    <string name="widget_screen_add_widget_button">Добавить виджет на главный экран</string>
+    <string name="widget_screen_update_widget_button">Принудительное фоновое обновление</string>
+    <string name="widget_screen_saved_key_title">Текущий сохраненный ключ:</string>
+
+    <string name="widget_screen_pin_widget_error">Добавление виджета не поддерживается</string>
+
+    <string name="show_past_wishes">Показать прошедшие</string>
+
+    <string name="shop">Магазин</string>
+    <string name="bonus">Бонусы</string>
+
+    <string name="daily_bonus_streak">Ежедневный бонусный стрик</string>
+    <string name="next_bonus">Следующий бонус: %1$s %2$s</string>
+    <string name="bonus_ready_to_claim">Бонус готов к получению!</string>
+    <string name="claim_in_hours_minutes">Можно будет получить через: %1$dч %2$dм</string>
+    <string name="claim_in_minutes">Получить через: %1$dм</string>
+    <string name="claim_reward">Получить награду</string>
+    <string name="coins">монет</string>
+    <string name="bonus_claimed_success">Бонус успешно получен! Вы получили %1$s %2$s.</string>
+    <string name="bonus_received_coins">Вы получили %1$s %2$s!</string>
+    <string name="bonus_claim_failed">Не удалось получить бонус</string>
+
+
+    <string name="ad_not_available_yet">Реклама пока недоступна. Пожалуйста, подождите немного.</string>
+    <string name="ad_reward_received">Вы получили награду: %1$d %2$s!</string>
+    <string name="ad_not_loaded">Реклама не загружена. Пожалуйста, попробуйте позже.</string>
+    <string name="watch_ad_and_get_reward">Смотреть рекламу</string>
+    <string name="ad_available_in_minute">Реклама будет доступна менее чем через минуту</string>
+    <string name="ad_loading_wait">Реклама загружается, пожалуйста, подождите…</string>
+    <string name="ad_loading">Загрузка рекламы…</string>
+    <string name="ad_available_in">Реклама будет доступна через %1$d секунд</string>
+
+    <string name="share_wish_title">Поделиться пожеланием</string>
+    <string name="share_the_wish">Поделиться созданным пожеланием</string>
+
+    <string name="app_info_text">\n\nНайти другие мои пожелания можно по ключу %1$s в приложении https://play.google.com/store/apps/details?id=com.vangelnum.wishes В нем также можно создать свое пожелание</string>
+    <string name="share_image_download_failed">Не удалось скачать изображение для отправки</string>
+    <string name="share_image_preparation_error">Ошибка подготовки изображения: %1$s</string>
+    <string name="share_no_app_found">Не найдено приложение для отправки контента</string>
+
+    <string name="downloading_image">Загрузка изображения</string>
+    <string name="downloading_image_description">Загрузка изображения…</string>
+    <string name="download_started">Загрузка началась. Проверьте папку "Загрузки".</string>
+    <string name="download_failed">Ошибка загрузки</string>
+
+    <string name="failed_holidays">Ошибка загрузки праздников</string>
+    <string name="loading_profile">Загружаем ваш профиль…</string>
+    <string name="update_profile_waiting">Обновляем профиль..</string>
+
+    <string name="configure_widget">Настройка виджета</string>
+    <string name="save_and_add_widget">Сохранить и добавить виджет</string>
+
+    <string name="widget_screen_info_text">Здесь вы можете добавить ключи для отслеживания. Для каждого ключа можно добавить отдельный виджет на главный экран.</string>
+    <string name="widget_screen_create_new_key_title">Создать новый ключ</string>
+    <string name="widget_screen_add_button_description">Добавить</string>
+    <string name="widget_screen_no_keys_added">Вы еще не добавили ни одного ключа.</string>
+    <string name="widget_screen_your_keys_title">Ваши ключи для виджета</string>
+    <string name="widget_screen_delete_key_description">Удалить ключ %1$s</string>
+    <string name="widget_screen_activity_not_found_error">Не удалось получить доступ к Activity.</string>
+    <string name="widget_screen_add_widget_button_text">Добавить виджет с этим ключом</string>
+    <string name="widget_screen_request_pin_widget_exception">Ошибка при запросе добавления виджета: %1$s</string>
+    <string name="widget_screen_pin_widget_not_supported_error">Ваш лаунчер не поддерживает добавление виджетов таким способом.</string>
+
+    <string name="successful_registration">Регистрация прошла успешно!</string>
+    <string name="lets_add_a_photo">Давайте добавим фото профиля</string>
+    <string name="select_from_gallery">Выбрать из галереи</string>
+    <string name="select_another_photo_from_gallery">Выбрать другое фото</string>
+    <string name="delete_photo">Удалить фото</string>
+    <string name="or_text">или</string>
+    <string name="profile_update_success_subtitle">Всё готово — увидимся на главной</string>
+</resources>
